@@ -1,0 +1,7 @@
+Primary keys uniquely identify every individual record in a table (such as book_id, member_id, and author_id),
+ensuring that no duplicate or ambiguous rows exist when updating or deleting data. Foreign keys link child tables
+to parent tables by referencing those primary keys, which enforces referential integrity and prevents invalid
+records—such as creating a loan for a non-existent member or deleting a member who still has active loans. 
+Together, primary and foreign keys establish clean one-to-many relationships (for example, one author writing
+many books, or one member taking out many loans) that eliminate redundant data storage and allow accurate
+multi-table queries using JOIN.
