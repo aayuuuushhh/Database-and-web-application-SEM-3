@@ -1,10 +1,10 @@
 <?php
 require "header.php";
 // part 1 Set Up the Booking Data
-$customerName = "Mei";          
-$customerAge = 20;                      
-$ticketPrice = 48.50;                   
-$numberOfTickets = 3;                   
+$customerName = "David Smith";          
+$customerAge = 70;                      
+$ticketPrice = 38.00;                   
+$numberOfTickets = 4;                   
 $isCinemaMember = true;                 
 
 $interestedFilms = [
@@ -96,15 +96,21 @@ foreach ($interestedFilms as $film) {
 }
 
 // part 6A Search for one film and stop
-$targetFilm = "Spiderman";
+$targetFilm = "Ramayana";
+$found = false;
+
 foreach ($interestedFilms as $film) {
     echo "Checking: $film <br>";
     if ($film === $targetFilm) {
-        echo " Target film found: $film <br>";
+        echo "Target film found: $film <br>";
+        $found = true;
         break;
     }
 }
 
+if (!$found) {
+    echo "Target film '$targetFilm' is not available.<br>";
+}
 //part 6b switch to produce a customer message
 switch ($ticketCategory) {
     case "child":
